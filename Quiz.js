@@ -11,3 +11,8 @@ function getMonthName(number) {
     return months[number - 1];
   }
 }
+console.log(getMonthName(1)); // January
+console.log(getMonthName(5)); // May
+console.log(getMonthName(12)); // December
+
+module.exports = getMonthName;
