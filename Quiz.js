@@ -20,4 +20,11 @@ function getMonthName(month) {
     return "Invalid Month";
   }
 }
+
+console.log(getMonthName(1));
+console.log(getMonthName(12));
+console.log(getMonthName(5));
+console.log(getMonthName(0));
+console.log(getMonthName(13));
+
 module.exports = getMonthName;
