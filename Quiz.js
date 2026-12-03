@@ -1,4 +1,4 @@
-function getMonthName(month) {
+function getMonthName(monthNumber) {
   const months = [
     "January",
     "February",
@@ -14,17 +14,17 @@ function getMonthName(month) {
     "December",
   ];
 
-  if (Number.isInteger(month) && month >= 1 && month <= 12) {
-    return months[month - 1];
+  if (Number.isInteger(monthNumber) && monthNumber >= 1 && monthNumber <= 12) {
+    return months[monthNumber - 1];
   } else {
     return "Invalid Month";
   }
 }
 
 console.log(getMonthName(1));
+console.log(getMonthName(7));
 console.log(getMonthName(12));
+console.log(getMonthName(4));
 console.log(getMonthName(5));
-console.log(getMonthName(0));
-console.log(getMonthName(13));
 
-module.exports = getMonthName;
+module.exports = getMonthName;   
